@@ -1,5 +1,3 @@
-# WireShark-
-# Wireshark_practical
 # Wireshark Network Traffic Analysis
 
 ## Overview
